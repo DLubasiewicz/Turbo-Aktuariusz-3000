@@ -1,0 +1,10 @@
+- [x] docs/plans/PLAN_start_screen.md
+- [x] docs/plans/PLAN_exam_selection.md
+- [x] docs/plans/PLAN_mode_selection.md
+- [x] docs/plans/PLAN_question_display.md
+- [x] docs/plans/PLAN_answer_feedback.md
+- [x] docs/plans/PLAN_auto_advance.md
+- [x] docs/plans/PLAN_test_mode.md
+- [x] docs/plans/PLAN_scoring_summary.md
+- [x] docs/plans/PLAN_localStorage_questions.md
+- [x] docs/plans/PLAN_shuffle_questions.md
